@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "device": {
+    "x25519_pub": "xWOhfb2DoqbdLpb7eagBtmVCTLBVPE5V462wTl07sCg="
+  },
+  "allowed_signers": [
+    {
+      "name": "local-publisher",
+      "ed25519_pub": "cTGde5cfBl4/iW4dy/jWf8Rbm6QK3U7ECQscR0nVvs4="
+    }
+  ],
+  "revoked_signers": [
+    "cTGde5cf..."
+  ],
+  "revoked_bundles_sha256": [
+    "c26bc5...0abd1"
+  ],
+  "replay": {
+    "enforce": true
+  }
+}

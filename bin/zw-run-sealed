@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+source "$HERE/.venv/bin/activate"
+python "$HERE/apps/runner_sealed.py" --bundle "$1"

@@ -1,0 +1,40 @@
+{
+  "id": "from_onnx",
+  "inputs": [
+    {
+      "id": "x",
+      "shape": [
+        1,
+        1,
+        512,
+        512
+      ],
+      "dtype": "f32"
+    }
+  ],
+  "params": [
+    {
+      "id": "w",
+      "shape": [
+        1,
+        1,
+        3,
+        3
+      ],
+      "dtype": "f32"
+    }
+  ],
+  "ops": [
+    {
+      "type": "conv3x3",
+      "x": "x",
+      "w": "w",
+      "out": "y"
+    },
+    {
+      "type": "relu",
+      "x": "y",
+      "out": "z"
+    }
+  ]
+}

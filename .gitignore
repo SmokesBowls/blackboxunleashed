@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+results/
+runtime/replay_db.json
+bundles/
+# NEVER commit private keys; lives outside repo but double-warning:
+# ~/.zw/keys/*

@@ -1,0 +1,9 @@
+{
+  "id": "graph_dense_relu",
+  "inputs": [{ "id": "x", "shape": [1024, 1024], "dtype": "f32" }],
+  "params": [{ "id": "W", "shape": [1024, 1024], "dtype": "f32" }],
+  "ops": [
+    { "type": "matmul", "a": "x", "b": "W", "out": "y" },
+    { "type": "relu",   "x": "y",          "out": "z" }
+  ]
+}
